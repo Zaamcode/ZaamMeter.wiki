@@ -340,7 +340,7 @@ Grid | Panel |                      Game
  []  |  []   |                  TeraBlaster
 [X]  |  []   |                    Terraria
  []  |  []   |                   Teslagrad
- []  |  []   |                This War of Mine
+[X]  |  []   |                This War of Mine
 [X]  |  []   |                Thomas Was Alone
  []  |  []   |             Time Gentlemen Please!
 [X]  |  []   |         Tiny & Big Grandpas Leftovers
@@ -469,6 +469,7 @@ Grid | Panel |       Game
 
 # Single Games
 
-Grid | Panel | Game
-:--: | :---: | :---:
- []  |  []   | Dofus
+Grid | Panel |   Game
+:--: | :---: | :------:
+ []  |  []   |  Dofus
+[X]  |  []   | Paladins
