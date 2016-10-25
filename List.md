@@ -389,6 +389,7 @@ Grid | Panel |                      Game
 
 Grid | Panel |    Game
 :--: | :---: | :---------:
+ []  |  []   |  Diablo 3
 [X]  |  []   | HearthStone
 
 # Desura
